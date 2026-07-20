@@ -1,0 +1,137 @@
+{% if product.id == 10391798874386 %}
+<style>
+#fs-sel *,#fs-sel *::before,#fs-sel *::after{box-sizing:border-box;margin:0;padding:0}
+#fs-sel{font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',sans-serif;background:#0d0d0d;color:#f2f0ed;padding:28px 20px;margin:28px 0;border:1px solid #252525}
+#fs-sel .fs-brand{font-size:10px;letter-spacing:0.22em;text-transform:uppercase;color:#4a4a46;margin-bottom:14px}
+#fs-sel .fs-title{font-size:19px;font-weight:300;letter-spacing:0.04em;text-transform:uppercase;line-height:1.25;margin-bottom:8px}
+#fs-sel .fs-title span{color:#888880;font-weight:100}
+#fs-sel .fs-sub{font-size:11px;font-weight:300;color:#888880;letter-spacing:0.04em;line-height:1.6;margin-bottom:22px;padding-bottom:18px;border-bottom:1px solid #252525}
+#fs-sel .fs-pw{display:flex;align-items:center;gap:10px;margin-bottom:22px}
+#fs-sel .fs-pb{display:flex;gap:3px;flex:1}
+#fs-sel .fs-pd{height:1px;flex:1;background:#333;transition:background 0.3s}
+#fs-sel .fs-pd.active{background:#f2f0ed}
+#fs-sel .fs-pd.done{background:#4a4a46}
+#fs-sel .fs-pl{font-size:9px;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;color:#4a4a46;white-space:nowrap;transition:opacity 0.2s}
+#fs-sel .fs-step{display:none}
+#fs-sel .fs-step.active{display:block;animation:fsIn 0.2s ease}
+@keyframes fsIn{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:translateY(0)}}
+#fs-sel .fs-q{font-size:11px;font-weight:500;letter-spacing:0.12em;text-transform:uppercase;color:#f2f0ed;margin-bottom:12px}
+#fs-sel .fs-opts{display:flex;flex-direction:column;gap:5px}
+#fs-sel .fs-opt{background:#161616;border:1px solid #252525;padding:12px 14px;cursor:pointer;display:flex;align-items:center;justify-content:space-between;gap:12px;transition:border-color 0.15s,background 0.15s;-webkit-tap-highlight-color:transparent}
+#fs-sel .fs-opt:hover{border-color:#333;background:#1c1c1c}
+#fs-sel .fs-opt:active{border-color:#4a4a46}
+#fs-sel .fs-on{font-size:13px;font-weight:400;color:#f2f0ed;margin-bottom:2px;letter-spacing:0.03em}
+#fs-sel .fs-od{font-size:10.5px;font-weight:300;color:#888880;letter-spacing:0.02em;line-height:1.4}
+#fs-sel .fs-arr{color:#4a4a46;font-size:16px;flex-shrink:0}
+#fs-sel .fs-result{display:none}
+#fs-sel .fs-result.active{display:block;animation:fsIn 0.22s ease}
+#fs-sel .fs-ey{font-size:9px;font-weight:400;letter-spacing:0.22em;text-transform:uppercase;color:#4a4a46;margin-bottom:7px}
+#fs-sel .fs-rt{font-size:18px;font-weight:300;letter-spacing:0.06em;text-transform:uppercase;color:#f2f0ed;margin-bottom:5px}
+#fs-sel .fs-rs{font-size:11px;font-weight:300;color:#888880;letter-spacing:0.03em;line-height:1.6;margin-bottom:16px}
+#fs-sel .fs-card{background:#161616;border:1px solid #252525;padding:14px 15px;margin-bottom:6px}
+#fs-sel .fs-cl{font-size:9px;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:#4a4a46;margin-bottom:10px}
+#fs-sel .fs-ci{display:flex;gap:8px;margin-bottom:6px;font-size:11px;font-weight:300;color:#888880;line-height:1.4;letter-spacing:0.02em}
+#fs-sel .fs-ci:last-child{margin-bottom:0}
+#fs-sel .fs-cd{color:#c0c0c0;flex-shrink:0;margin-top:1px}
+#fs-sel .fs-tip{background:#0d0d0d;border:1px solid #252525;border-left:1px solid #c0c0c0;padding:12px 14px;font-size:10.5px;font-weight:300;color:#888880;line-height:1.65;margin-bottom:18px;letter-spacing:0.02em}
+#fs-sel .fs-tip strong{color:#f2f0ed;font-weight:400}
+#fs-sel .fs-back{display:inline-flex;align-items:center;gap:5px;background:none;border:none;font-size:9px;font-weight:300;letter-spacing:0.14em;text-transform:uppercase;color:#4a4a46;cursor:pointer;padding:0;margin-bottom:18px;font-family:inherit}
+#fs-sel .fs-back:hover{color:#888880}
+#fs-sel .fs-restart{display:inline-flex;align-items:center;gap:7px;background:none;border:1px solid #333;padding:9px 15px;font-size:9px;font-weight:400;letter-spacing:0.15em;text-transform:uppercase;color:#4a4a46;cursor:pointer;font-family:inherit;transition:border-color 0.15s,color 0.15s}
+#fs-sel .fs-restart:hover{border-color:#4a4a46;color:#888880}
+#fs-sel .fs-footer{margin-top:22px;padding-top:14px;border-top:1px solid #252525;display:flex;justify-content:space-between;align-items:center}
+#fs-sel .fs-fb{font-size:9px;font-weight:400;letter-spacing:0.2em;text-transform:uppercase;color:#4a4a46}
+#fs-sel .fs-ft{font-size:8px;font-weight:300;letter-spacing:0.18em;text-transform:uppercase;color:#252525}
+</style>
+
+<div id="fs-sel">
+  <div class="fs-brand">Final Stone · iPad Cases</div>
+  <div class="fs-title">Encontrá la funda<br><span>exacta</span> para tu iPad.</div>
+  <div class="fs-sub">Respondé 2 preguntas — te decimos cuál necesitás.</div>
+
+  <div class="fs-pw">
+    <div class="fs-pb">
+      <div class="fs-pd active" id="fsd1"></div>
+      <div class="fs-pd" id="fsd2"></div>
+      <div class="fs-pd" id="fsd3"></div>
+    </div>
+    <div class="fs-pl" id="fspl">Paso 1 / 2</div>
+  </div>
+
+  <div class="fs-step active" id="fss1">
+    <div class="fs-q">¿Qué tipo de iPad tenés?</div>
+    <div class="fs-opts">
+      <div class="fs-opt" onclick="fsS1('base')"><div><div class="fs-on">iPad</div><div class="fs-od">El modelo más accesible. Sin "Air" ni "Pro" en el nombre.</div></div><div class="fs-arr">›</div></div>
+      <div class="fs-opt" onclick="fsS1('air')"><div><div class="fs-on">iPad Air</div><div class="fs-od">Más delgado, varios colores. Dice "Air" en el dorso.</div></div><div class="fs-arr">›</div></div>
+      <div class="fs-opt" onclick="fsS1('pro')"><div><div class="fs-on">iPad Pro</div><div class="fs-od">El más premium. Bordes ultrafinos. Dice "Pro" en el dorso.</div></div><div class="fs-arr">›</div></div>
+      <div class="fs-opt" onclick="fsS1('nose')"><div><div class="fs-on">No sé cuál tengo</div><div class="fs-od">Te ayudamos a identificarlo en 10 segundos.</div></div><div class="fs-arr">›</div></div>
+    </div>
+  </div>
+
+  <div class="fs-step" id="fss2">
+    <button class="fs-back" onclick="fsBack(1)">← Volver</button>
+    <div class="fs-q" id="fss2q"></div>
+    <div class="fs-opts" id="fss2o"></div>
+  </div>
+
+  <div class="fs-step" id="fss-nose">
+    <button class="fs-back" onclick="fsBack(1)">← Volver</button>
+    <div class="fs-q">Identificá tu modelo</div>
+    <div class="fs-card" style="margin-bottom:6px">
+      <div class="fs-cl">Opción 1 — Más rápida</div>
+      <div class="fs-ci"><span class="fs-cd">·</span><span>En tu iPad: <strong>Ajustes → General → Información → Modelo</strong>. Aparece el nombre exacto.</span></div>
+    </div>
+    <div class="fs-card" style="margin-bottom:16px">
+      <div class="fs-cl">Opción 2 — Por el dorso</div>
+      <div class="fs-ci"><span class="fs-cd">·</span><span>Mirá el texto grabado atrás. Dice "iPad", "iPad Air" o "iPad Pro".</span></div>
+    </div>
+    <div class="fs-opts">
+      <div class="fs-opt" onclick="fsS1('base')"><div><div class="fs-on">Es un iPad</div></div><div class="fs-arr">›</div></div>
+      <div class="fs-opt" onclick="fsS1('air')"><div><div class="fs-on">Es un iPad Air</div></div><div class="fs-arr">›</div></div>
+      <div class="fs-opt" onclick="fsS1('pro')"><div><div class="fs-on">Es un iPad Pro</div></div><div class="fs-arr">›</div></div>
+    </div>
+  </div>
+
+  <div class="fs-result" id="fs-res">
+    <button class="fs-back" onclick="fsBack(2)">← Volver</button>
+    <div class="fs-ey">Tu funda es</div>
+    <div class="fs-rt" id="fs-rt"></div>
+    <div class="fs-rs" id="fs-rs"></div>
+    <div class="fs-card">
+      <div class="fs-cl">Modelos compatibles</div>
+      <div id="fs-rc"></div>
+    </div>
+    <div class="fs-tip" id="fs-rtip" style="margin-top:6px"></div>
+    <button class="fs-restart" onclick="fsRestart()">↺ &nbsp;Empezar de nuevo</button>
+  </div>
+
+  <div class="fs-footer">
+    <div class="fs-fb">Final Stone</div>
+    <div class="fs-ft">Diseño que funciona</div>
+  </div>
+</div>
+
+<script>
+(function(){
+var sel=null;
+var R={
+  base:{title:'iPad Base 11"',sub:'Todos los modelos base de 11" comparten el mismo chassis.',compat:['iPad 10ª generación (2022)','iPad 11 — A16 (2025)','iPad 12 (2026) — próximamente'],tip:'¿Tenés un iPad anterior a 2022? Esos modelos tienen un chassis distinto y <strong>no son compatibles</strong> con esta funda.'},
+  air11:{title:'iPad Air 11"',sub:'Cubre todas las generaciones del Air de 11" y 10.9", incluyendo el M4 de 2026.',compat:['iPad Air 4ª gen — 10.9" (2020)','iPad Air 5ª gen — 10.9" (2022)','iPad Air 11" — M2 (2024)','iPad Air 11" — M3 (2025)','iPad Air 11" — M4 (2026)'],tip:'Esta funda <strong>no es compatible con el iPad Pro 11"</strong> aunque tenga el mismo tamaño. El Pro tiene un chassis diferente.'},
+  air13:{title:'iPad 13" Universal',sub:'Una sola funda cubre el Air 13" y el Pro 12.9" de varias generaciones.',compat:['iPad Pro 12.9" — 3ª gen (2018)','iPad Pro 12.9" — 4ª gen (2020)','iPad Pro 12.9" — 5ª gen (2021)','iPad Pro 12.9" — 6ª gen (2022)','iPad Air 13" — M2 (2024)','iPad Air 13" — M3 (2025)','iPad Air 13" — M4 (2026)'],tip:'Si tenés un iPad Pro 12.9" <strong>comprado entre 2018 y 2022</strong>, esta es tu funda. También aplica para todos los Air 13" desde 2024.'},
+  pro11:{title:'iPad Pro 11"',sub:'Exclusivo para el iPad Pro 11" con chip M4 o M5.',compat:['iPad Pro 11" — M4 (2024)','iPad Pro 11" — M5 (2025)'],tip:'Esta funda <strong>no es compatible</strong> con versiones anteriores del Pro 11" (M1, M2, M3) ni con el iPad Air 11". El chassis cambió con el M4.'},
+  pro13:{title:'iPad Pro 13"',sub:'Exclusivo para el iPad Pro 13" con chip M4 o M5.',compat:['iPad Pro 13" — M4 (2024)','iPad Pro 13" — M5 (2025)'],tip:'Si tenés un iPad Pro 12.9" <strong>comprado antes de 2024</strong>, necesitás la funda "iPad 13 Universal", no esta.'}
+};
+function fsS1(t){sel=t;fsH('fss1');fsH('fss-nose');if(t==='nose'){fsS('fss-nose');fsDot(2);fsL('');return;}if(t==='base'){fsR('base');fsDot(3);fsL('Listo');return;}var q=document.getElementById('fss2q');var o=document.getElementById('fss2o');if(t==='air'){q.textContent='¿De qué tamaño es tu iPad Air?';o.innerHTML=fsOp('air11','11 pulgadas','El más compacto. Antes era 10.9" (2020–2022).')+fsOp('air13','13 pulgadas','El más grande. Antes era el Pro 12.9".');}else{q.textContent='¿De qué tamaño es tu iPad Pro?';o.innerHTML=fsOp('pro11','11 pulgadas','El Pro más compacto.')+fsOp('pro13','13 pulgadas — M4 o M5 (2024–2025)','Los modelos más recientes.')+fsOp('air13','12.9" comprado entre 2018 y 2022','Pro 12.9" de 3ª a 6ª generación.');}fsS('fss2');fsDot(2);fsL('Paso 2 / 2');}
+function fsOp(k,n,d){return '<div class="fs-opt" onclick="fsS2(\''+k+'\')"><div><div class="fs-on">'+n+'</div><div class="fs-od">'+d+'</div></div><div class="fs-arr">›</div></div>';}
+function fsS2(k){fsH('fss2');fsR(k);fsDot(3);fsL('Listo');}
+function fsR(k){var r=R[k];document.getElementById('fs-rt').textContent=r.title;document.getElementById('fs-rs').textContent=r.sub;document.getElementById('fs-rtip').innerHTML=r.tip;document.getElementById('fs-rc').innerHTML=r.compat.map(function(c){return '<div class="fs-ci"><span class="fs-cd">·</span><span>'+c+'</span></div>';}).join('');fsS('fs-res');}
+function fsBack(to){fsH('fs-res');fsH('fss2');fsH('fss-nose');if(to===1){fsS('fss1');fsDot(1);fsL('Paso 1 / 2');}else{if(sel&&sel!=='base'){fsS('fss2');fsDot(2);fsL('Paso 2 / 2');}else{fsS('fss1');fsDot(1);fsL('Paso 1 / 2');}}}
+function fsRestart(){sel=null;fsH('fs-res');fsH('fss2');fsH('fss-nose');fsS('fss1');fsDot(1);fsL('Paso 1 / 2');}
+function fsS(id){document.getElementById(id).classList.add('active');}
+function fsH(id){document.getElementById(id).classList.remove('active');}
+function fsDot(a){for(var i=1;i<=3;i++){var d=document.getElementById('fsd'+i);d.classList.remove('active','done');if(i<a)d.classList.add('done');else if(i===a)d.classList.add('active');}}
+function fsL(t){var el=document.getElementById('fspl');el.textContent=t||'';el.style.opacity=t?'1':'0';}
+window.fsS1=fsS1;window.fsS2=fsS2;window.fsBack=fsBack;window.fsRestart=fsRestart;
+})();
+</script>
+{% endif %}
