@@ -1,7 +1,0 @@
-node_modules/
-whisper.cpp/
-*.wav
-raw-footage/*
-references/*
-output/*
-!*/.gitkeep
